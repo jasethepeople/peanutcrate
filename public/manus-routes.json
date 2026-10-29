@@ -1,0 +1,5 @@
+{
+  "routes": [
+    { "path": "/", "title": "PeanutCrate — Artisanal Peanut Subscription Box" }
+  ]
+}

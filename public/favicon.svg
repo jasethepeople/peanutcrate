@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#F7C948"/>
+  <!-- Peanut shell shape -->
+  <path d="M26 12 C18 12 14 20 18 28 C20 32 19 33 17 37 C13 45 17 52 26 52 C35 52 39 45 35 37 C33 33 34 32 36 28 C40 20 36 12 26 12 Z" fill="#FF6B4A" stroke="#3D2817" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Cheerful eyes and smile -->
+  <circle cx="23" cy="22" r="2.5" fill="#3D2817"/>
+  <circle cx="29" cy="22" r="2.5" fill="#3D2817"/>
+  <path d="M22 28 Q26 33 30 28" stroke="#3D2817" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Rosy cheeks -->
+  <circle cx="20" cy="25" r="1.5" fill="#F0B429"/>
+  <circle cx="32" cy="25" r="1.5" fill="#F0B429"/>
+</svg>
